@@ -10,23 +10,23 @@ class MarkdownViewer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mdellavo/markdown-viewer/releases/download/v0.20.0/markdown-viewer-aarch64-apple-darwin.tar.gz"
-      sha256 "0bd3dc30ce1ce93d0506bf526bb034f1b1b2b8743f708313a6e49e9096160d23"
+      url "https://github.com/mdellavo/markdown-viewer/releases/download/v0.20.1/markdown-viewer-aarch64-apple-darwin.tar.gz"
+      sha256 "977b51c21cc0a80ad0d01c9492b6e6fe1da23a50bde043d936c33b3aa49fd701"
     end
     on_intel do
-      url "https://github.com/mdellavo/markdown-viewer/releases/download/v0.20.0/markdown-viewer-x86_64-apple-darwin.tar.gz"
-      sha256 "fc59928cc6acae4158b8d96395175627c719fa8742057df3425f2e69fe6afa4e"
+      url "https://github.com/mdellavo/markdown-viewer/releases/download/v0.20.1/markdown-viewer-x86_64-apple-darwin.tar.gz"
+      sha256 "e7e70a7fc8934926afc5e234674f40a476f3a00def7b6fa31e89a8773fcf615d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mdellavo/markdown-viewer/releases/download/v0.20.0/markdown-viewer-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9c75ef6e286b106cb8ae863745ded08bcea1e172224ec2248a17d980a98b33cb"
+      url "https://github.com/mdellavo/markdown-viewer/releases/download/v0.20.1/markdown-viewer-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ae5aac97f023222a7507d046e14f1b3c8325fa20bb202bc0e49c8b663bac3071"
     end
     on_intel do
-      url "https://github.com/mdellavo/markdown-viewer/releases/download/v0.20.0/markdown-viewer-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0fc57bc36933c63cedf16010adde7bb43e7f57022c7e0ffd22eda44360510e13"
+      url "https://github.com/mdellavo/markdown-viewer/releases/download/v0.20.1/markdown-viewer-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bf28fdb5fb9b6ef690df865ff09d92445aaa151a2ad4150ed058a2032731c5d4"
     end
   end
 
