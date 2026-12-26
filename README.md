@@ -22,3 +22,7 @@ brew install markdown-viewer
 Formulae are updated by each project's release workflow. Prebuilt binaries
 are provided for macOS (Apple Silicon and Intel) and Linux (x86_64 and
 ARM64); `brew install --HEAD` builds from source.
+
+## License
+
+Licensed under the GNU General Public License v3.0 or later. See [LICENSE](LICENSE).
