@@ -1,6 +1,6 @@
 cask "pass-macos" do
-  version "0.6.0"
-  sha256 "94f847ec8c50b5efecf4391745c4a744e80bd48735a1c3664bbcdd108f926ddb"
+  version "0.7.0"
+  sha256 "d0ce50afe9bd6a936c88055cd4c57a0bd593f34f10c564a971675c3379ecb59e"
 
   url "https://github.com/mdellavo/pass-macos/releases/download/v#{version}/pass-macos-#{version}.zip"
   name "Pass for macOS"
